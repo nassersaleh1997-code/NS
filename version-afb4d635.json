@@ -1,0 +1,18 @@
+{
+  "version": "2.20.0",
+  "url": "https://github.com/nassersaleh1997-code/NS/raw/main/NS-Pro-Fashion-POS-Setup-2.20.0.exe",
+  "notes": "فحص التحديثات بقى شغال تلقائي — حدّث من الزرار",
+  "latestVersion": "2.20.0",
+  "downloadUrl": "https://github.com/nassersaleh1997-code/NS/raw/main/NS-Pro-Fashion-POS-Setup-2.20.0.exe",
+  "notesAr": "فحص التحديثات بقى شغال تلقائي — حدّث من الزرار",
+  "publishedAt": "2026-12-18",
+  "laundry": {
+    "product": "laundry",
+    "version": "4.7.7",
+    "url": "https://raw.githubusercontent.com/nassersaleh1997-code/NS/main/NS-Maghsala-Pro-Setup-4.7.7.exe",
+    "downloadUrl": "https://raw.githubusercontent.com/nassersaleh1997-code/NS/main/NS-Maghsala-Pro-Setup-4.7.7.exe",
+    "notes": "قسم التخزين الخارجي وتنبيه الفلاشة، وإصلاح جدول الطلبات",
+    "notesAr": "قسم التخزين الخارجي وتنبيه الفلاشة، وإصلاح جدول الطلبات",
+    "publishedAt": "2026-12-21"
+  }
+}
